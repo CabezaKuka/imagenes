@@ -1,0 +1,29 @@
+TEXTOS PARA FACEBOOK · OPTIMAX
+Cada texto acompaña el creativo con el mismo número.
+
+01 · Del plano al corte
+¿Trabajás con chapa, perfiles o estructuras metálicas? Con optiMAX podés distribuir piezas en la plancha, preparar listas de corte y diseñar portones, escaleras y tolvas desde la PC. Descargá la demo gratis para Windows en https://optimax.lat/
+
+02 · Nesting de chapa
+100 gajos. De seis planchas a cinco. En este trabajo, optiMAX encontró un acomodo que mantuvo los 10 mm de margen y los 3 mm de separación entre piezas. Cargá tus DXF y probá el nesting de la demo en https://optimax.lat/
+
+03 · Rejas y portones
+Cargá el ancho y el alto, elegí los perfiles y el relleno, y revisá el portón en 3D. En optiMAX PRO podés sacar el plano y la lista de corte con las piezas marcadas. Conocé el módulo en https://optimax.lat/
+
+04 · Escaleras
+¿Escalera recta, en L o en U? Cargá las medidas, revisá el diseño en 3D y prepará el plano y la lista de corte. Conocé Escaleras en optiMAX PRO en https://optimax.lat/
+
+05 · Tolvas y desarrollos
+De las medidas al despliegue de chapa. Prepará tolvas, curvas, injertos, conos y transiciones. La curva redonda por sectores está incluida en la demo. Conocé el catálogo en https://optimax.lat/
+
+06 · Barras y guillotina
+Pegá los largos de tus perfiles desde Excel y calculá cómo repartirlos por barra. Para chapa rectangular, el módulo Guillotina arma los cortes de lado a lado. Probá hasta cinco piezas por módulo en la demo en https://optimax.lat/
+
+07 · Carteles y logos
+Usá el texto, un ícono o el logo del cliente para preparar un cartel calado. optiMAX PRO permite agregar puentes para sostener las islas del dibujo y exportar el DXF. Mirá los ejemplos en https://optimax.lat/
+
+08 · Foto a DXF
+¿Necesitás copiar una pieza que ya tenés? Sacale una foto sobre la hoja de calibración, detectá su contorno y revisá las medidas. Probá la detección en la demo. Con PRO podés exportar el DXF. https://optimax.lat/
+
+09 · Costos y presupuesto
+Calculá cuánto pesa la chapa, cuántos metros de corte requiere el trabajo y cuánto tiempo puede tomar. En optiMAX PRO podés preparar tu presupuesto en PDF y generar una versión para el cliente. https://optimax.lat/
